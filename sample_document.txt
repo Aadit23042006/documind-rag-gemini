@@ -1,0 +1,13 @@
+DocuMind RAG is a document-based question answering system.
+
+The project uses Retrieval-Augmented Generation (RAG) to answer questions from uploaded documents.
+
+FAISS is used as the vector database for storing and retrieving document embeddings.
+
+The document processing pipeline performs text extraction and text chunking before generating embeddings.
+
+The system uses the sentence-transformers/all-MiniLM-L6-v2 embedding model.
+
+After retrieving relevant document chunks, the system sends the retrieved context to the Gemini language model to generate a grounded answer.
+
+The purpose of the system is to reduce hallucinations by answering questions using information retrieved from the provided documents.
